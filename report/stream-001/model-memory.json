@@ -1,0 +1,16 @@
+{
+  "observed_at": "2026-12-08T16:05:15.9520773+03:00",
+  "pid": 20568,
+  "mode": "CPU, 4 threads, context 8192",
+  "private_bytes": 3119525888,
+  "cpu_seconds": 1409.046875,
+  "working_set_bytes": 3029635072,
+  "weight_sha256": "9aa0668a77fc5fb3e047eac7276022806b6ccc060324a1575ec1ac370741ffe4",
+  "final_observation": {
+    "working_set_bytes": 2601275392,
+    "observed_at": "2026-12-08T14:39:03.9051688+00:00",
+    "peak_working_set_bytes": 4196077568,
+    "private_bytes": 10144079872,
+    "cpu_seconds": 17293.25
+  }
+}

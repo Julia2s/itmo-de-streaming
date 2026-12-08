@@ -1,0 +1,3 @@
+
+GROUP               TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-stream-001 vacancies       0          -               150             -               rdkafka-e7be0683-95cb-4271-9a6e-de34e862ba59 /172.26.0.4     rdkafka

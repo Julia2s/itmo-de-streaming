@@ -1,0 +1,48 @@
+[
+  {
+    "bytes": 19888,
+    "sha256": "79886046a1313bab333bf38e9567db963c41d2bd78fcf3901187703f5109ae5f",
+    "file": "vendor/tdecision_adapter.py",
+    "original_sha256": "012114fc738decb68edfb3ec072d3a7691c74ec41108c75e5306982dfa65328e"
+  },
+  {
+    "bytes": 7755,
+    "sha256": "273d8e0e683b885071fb17e08d71e5f2a5ddfb5309756181681de4f5a1822d80",
+    "file": "data/models/tokenizer/chat_template.jinja"
+  },
+  {
+    "bytes": 2558,
+    "sha256": "a6625337a1555500bbd2f3d7028885b2529c76f3660d68e3102cdff3b0e5fe3d",
+    "file": "data/models/tokenizer/config.json"
+  },
+  {
+    "bytes": 5366,
+    "sha256": "c0f788fb9327aada779565ea19b9c96e4ddad2446c928aa0983bcad8f725dc1b",
+    "file": "data/models/tokenizer/new256-profile.json"
+  },
+  {
+    "bytes": 390,
+    "sha256": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516",
+    "file": "data/models/tokenizer/preprocessor_config.json"
+  },
+  {
+    "bytes": 16709,
+    "sha256": "49e2b6e395f959f077f1e992b338919c0d4a9732fc6e613995e06557f843500c",
+    "file": "data/models/tokenizer/tokenizer_config.json"
+  },
+  {
+    "bytes": 12807982,
+    "sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+    "file": "data/models/tokenizer/tokenizer.json"
+  },
+  {
+    "bytes": 385,
+    "sha256": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13",
+    "file": "data/models/tokenizer/video_preprocessor_config.json"
+  },
+  {
+    "bytes": 2171213696,
+    "sha256": "9aa0668a77fc5fb3e047eac7276022806b6ccc060324a1575ec1ac370741ffe4",
+    "file": "data/models/T-Decision-1-2B-Q4_K_M.gguf"
+  }
+]

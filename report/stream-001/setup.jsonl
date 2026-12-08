@@ -1,0 +1,2 @@
+{"at": "2026-12-08T12:41:59.554+00:00", "event": "prepared", "count": 150, "silver_snapshot": 4773713447058723308}
+{"at": "2026-12-08T12:43:56.547+00:00", "event": "topics_ready", "topics": ["vacancies", "answers"]}

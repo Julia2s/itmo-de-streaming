@@ -1,0 +1,11 @@
+ Container de-streaming-tools-run-a453f46938dd Creating 
+ Container de-streaming-tools-run-a453f46938dd Created 
+test_answer_schema_rejects_invalid_labels (test_streaming.StreamingTest.test_answer_schema_rejects_invalid_labels) ... ok
+test_chunk_aggregation (test_streaming.StreamingTest.test_chunk_aggregation) ... ok
+test_chunks_preserve_all_characters (test_streaming.StreamingTest.test_chunks_preserve_all_characters) ... ok
+test_sink_upsert_survives_replay (test_streaming.StreamingTest.test_sink_upsert_survives_replay) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.812s
+
+OK

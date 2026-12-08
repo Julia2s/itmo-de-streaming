@@ -1,0 +1,72 @@
+name: de-streaming
+x-worker: &worker
+  build: .
+  image: de-streaming:local
+  init: true
+  working_dir: /app
+  volumes:
+    - .:/app
+    - ${HW6_DIR:-../itmo-de-iceberg-pyspark}:/workspace
+  environment: &environment
+    RUN_ID: ${RUN_ID:-stream-001}
+    KAFKA_BOOTSTRAP: kafka:9092
+    ICEBERG_DB: /workspace/data/${HW6_RUN_ID:-run-20261208-01}/s3/catalog.db
+    ICEBERG_WAREHOUSE: s3://iceberg-homework/${HW6_RUN_ID:-run-20261208-01}/warehouse
+    S3_ENDPOINT: http://rustfs:9000
+    S3_ACCESS_KEY: ${S3_ACCESS_KEY:-lakehouse-local}
+    S3_SECRET_KEY: ${S3_SECRET_KEY:-lakehouse-local-secret}
+    MODEL_URL: http://host.docker.internal:30000
+    MODEL: ${MODEL:-T-Decision-1-2B-Q4_K_M}
+  networks: [default, hw6]
+  mem_limit: 1200m
+services:
+  kafka:
+    image: apache/kafka:3.9.1
+    hostname: kafka
+    environment:
+      KAFKA_NODE_ID: 1
+      KAFKA_PROCESS_ROLES: broker,controller
+      KAFKA_LISTENERS: PLAINTEXT://:9092,CONTROLLER://:9093
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:9092
+      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: CONTROLLER:PLAINTEXT,PLAINTEXT:PLAINTEXT
+      KAFKA_CONTROLLER_QUORUM_VOTERS: 1@kafka:9093
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
+      KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: 0
+      KAFKA_AUTO_CREATE_TOPICS_ENABLE: "false"
+      KAFKA_LOG_DIRS: /var/lib/kafka/data
+      KAFKA_HEAP_OPTS: -Xms256m -Xmx512m
+      CLUSTER_ID: MkU3OEVBNTcwNTJENDM2Qk
+    volumes: [kafka-data:/var/lib/kafka/data]
+    mem_limit: 1200m
+    healthcheck:
+      test: [CMD-SHELL, /opt/kafka/bin/kafka-topics.sh --bootstrap-server localhost:9092 --list]
+      interval: 5s
+      timeout: 10s
+      retries: 30
+  tools:
+    <<: *worker
+    profiles: [tools]
+  producer:
+    <<: *worker
+    command: [producer.py]
+    depends_on:
+      kafka: {condition: service_healthy}
+  decision:
+    <<: *worker
+    command: [decision.py]
+    depends_on:
+      kafka: {condition: service_healthy}
+  sink:
+    <<: *worker
+    command: [sink.py]
+    depends_on:
+      kafka: {condition: service_healthy}
+volumes:
+  kafka-data:
+networks:
+  hw6:
+    external: true
+    name: de-iceberg-pyspark_default

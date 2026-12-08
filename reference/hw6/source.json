@@ -1,0 +1,23 @@
+{
+  "project": "../itmo-de-iceberg-pyspark",
+  "run_id": "run-20261208-01",
+  "backend": "s3",
+  "catalog_db": "data/run-20261208-01/s3/catalog.db",
+  "warehouse": "s3://iceberg-homework/run-20261208-01/warehouse",
+  "bronze_table": "bronze.vacancies",
+  "silver_table": "silver.devops_vacancies",
+  "variant_role": "DevOps-инженер",
+  "missing_silver_fields": [],
+  "files": [
+    {
+      "source": "itmo-de-iceberg-pyspark/report/run-20261208-01/s3/tables/bronze.json",
+      "destination": "reference/hw6/bronze.json",
+      "sha256": "e4828e5b8d8dbadc11d0573995f48ec7da7c0b15ce96bdde0e309c80583a890b"
+    }
+  ],
+  "silver_reference": {
+    "source": "Live inspection of the existing HW6 catalog after enrichment",
+    "destination": "reference/hw6/silver.json",
+    "snapshot_id": 4773713447058723308
+  }
+}

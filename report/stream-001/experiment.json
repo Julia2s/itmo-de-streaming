@@ -1,0 +1,1236 @@
+{
+  "model": "T-Decision-1-2B-Q4_K_M",
+  "count": 20,
+  "changed": 1,
+  "total_full_seconds": 534.3040712239972,
+  "total_chunk_seconds": 566.0315302120043,
+  "time_ratio": 1.0593809044264346,
+  "results": [
+    {
+      "vacancy_id": 106817788,
+      "description_chars": 8347,
+      "full_answer": "удалённо",
+      "chunk_answer": "удалённо",
+      "full_seconds": 48.51512326900047,
+      "chunk_seconds": 59.20215236700096,
+      "full_response": {
+        "model": "T-Decision-1-2B-Q4_K_M",
+        "answers": {
+          "work_format": {
+            "type": "choice",
+            "x_label_mass": 0.00022799575098644194,
+            "choice": "удалённо",
+            "probabilities": {
+              "офис": 0.012003831432880809,
+              "гибрид": 0.01977495455220007,
+              "удалённо": 0.9069595955846717,
+              "не указано": 0.061261618430247564
+            },
+            "confidence": 0.8759461274462289
+          }
+        },
+        "usage": {
+          "input_tokens": 2017,
+          "output_tokens": 0
+        }
+      },
+      "chunk_responses": [
+        {
+          "model": "T-Decision-1-2B-Q4_K_M",
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "x_label_mass": 8.450926706044082e-05,
+              "choice": "не указано",
+              "probabilities": {
+                "офис": 0.11170551949631242,
+                "гибрид": 0.097807770550368,
+                "удалённо": 0.11042506538659125,
+                "не указано": 0.6800616445667284
+              },
+              "confidence": 0.5734155260889712
+            }
+          },
+          "usage": {
+            "input_tokens": 1028,
+            "output_tokens": 0
+          }
+        },
+        {
+          "model": "T-Decision-1-2B-Q4_K_M",
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "x_label_mass": 7.918234086502574e-05,
+              "choice": "не указано",
+              "probabilities": {
+                "офис": 0.15249206832985918,
+                "гибрид": 0.09500938554086674,
+                "удалённо": 0.14494539466117054,
+                "не указано": 0.6075531514681036
+              },
+              "confidence": 0.4767375352908048
+            }
+          },
+          "usage": {
+            "input_tokens": 1034,
+            "output_tokens": 0
+          }
+        },
+        {
+          "model": "T-Decision-1-2B-Q4_K_M",
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "x_label_mass": 0.0003659196214605574,
+              "choice": "удалённо",
+              "probabilities": {
+                "офис": 0.009113464159522496,
+                "гибрид": 0.012338644692203173,
+                "удалённо": 0.9521858329299869,
+                "не указано": 0.026362058218287354
+              },
+              "confidence": 0.9362477772399825
+            }
+          },
+          "usage": {
+            "input_tokens": 257,
+            "output_tokens": 0
+          }
+        }
+      ],
+      "chunks": 3,
+      "time_ratio": 1.2202824269608554,
+      "changed": false
+    },
+    {
+      "vacancy_id": 106909769,
+      "description_chars": 7303,
+      "full_answer": "офис",
+      "chunk_answer": "офис",
+      "full_seconds": 34.950401896000585,
+      "chunk_seconds": 40.97697053600041,
+      "full_response": {
+        "model": "T-Decision-1-2B-Q4_K_M",
+        "answers": {
+          "work_format": {
+            "type": "choice",
+            "x_label_mass": 0.0007529317002448762,
+            "choice": "офис",
+            "probabilities": {
+              "офис": 0.9771835850248874,
+              "гибрид": 0.006524784719912555,
+              "удалённо": 0.0040466161898490656,
+              "не указано": 0.012245014065350918
+            },
+            "confidence": 0.9695781133665166
+          }
+        },
+        "usage": {
+          "input_tokens": 1487,
+          "output_tokens": 0
+        }
+      },
+      "chunk_responses": [
+        {
+          "model": "T-Decision-1-2B-Q4_K_M",
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "x_label_mass": 0.0009497074607782262,
+              "choice": "офис",
+              "probabilities": {
+                "офис": 0.9815089847416658,
+                "гибрид": 0.0058057113254659665,
+                "удалённо": 0.003142034230048729,
+                "не указано": 0.009543269702819485
+              },
+              "confidence": 0.9753453129888877
+            }
+          },
+          "usage": {
+            "input_tokens": 829,
+            "output_tokens": 0
+          }
+        },
+        {
+          "model": "T-Decision-1-2B-Q4_K_M",
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "x_label_mass": 8.437149380230931e-05,
+              "choice": "не указано",
+              "probabilities": {
+                "офис": 0.10935057379206072,
+                "гибрид": 0.05243836567008425,
+                "удалённо": 0.17007636328818695,
+                "не указано": 0.668134697249668
+              },
+              "confidence": 0.557512929666224
+            }
+          },
+          "usage": {
+            "input_tokens": 792,
+            "output_tokens": 0
+          }
+        }
+      ],
+      "chunks": 2,
+      "time_ratio": 1.1724320269029425,
+      "changed": false
+    },
+    {
+      "vacancy_id": 107184244,
+      "description_chars": 5285,
+      "full_answer": "удалённо",
+      "chunk_answer": "удалённо",
+      "full_seconds": 32.94361915100035,
+      "chunk_seconds": 45.342603688000054,
+      "full_response": {
+        "model": "T-Decision-1-2B-Q4_K_M",
+        "answers": {
+          "work_format": {
+            "type": "choice",
+            "x_label_mass": 0.0004621995639588663,
+            "choice": "удалённо",
+            "probabilities": {
+              "офис": 0.005283819692964551,
+              "гибрид": 0.0046660372608233955,
+              "удалённо": 0.9758213989046995,
+              "не указано": 0.014228744141512557
+            },
+            "confidence": 0.9677618652062661
+          }
+        },
+        "usage": {
+          "input_tokens": 1429,
+          "output_tokens": 0
+        }
+      },
+      "chunk_responses": [
+        {
+          "model": "T-Decision-1-2B-Q4_K_M",
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "x_label_mass": 0.00013065132022539947,
+              "choice": "удалённо",
+              "probabilities": {
+                "офис": 0.022472434205169253,
+                "гибрид": 0.04923043424705107,
+                "удалённо": 0.8271665927435273,
+                "не указано": 0.10113053880425246
+              },
+              "confidence": 0.7695554569913697
+            }
+          },
+          "usage": {
+            "input_tokens": 1127,
+            "output_tokens": 0
+          }
+        },
+        {
+          "model": "T-Decision-1-2B-Q4_K_M",
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "x_label_mass": 0.0003562163264923341,
+              "choice": "удалённо",
+              "probabilities": {
+                "офис": 0.008414096197158251,
+                "гибрид": 0.005821802300978748,
+                "удалённо": 0.9654107725108777,
+                "не указано": 0.02035332899098529
+              },
+              "confidence": 0.9538810300145036
+            }
+          },
+          "usage": {
+            "input_tokens": 439,
+            "output_tokens": 0
+          }
+        }
+      ],
+      "chunks": 2,
+      "time_ratio": 1.3763698359966987,
+      "changed": false
+    },
+    {
+      "vacancy_id": 106580487,
+      "description_chars": 4554,
+      "full_answer": "офис",
+      "chunk_answer": "не указано",
+      "full_seconds": 31.9992417630001,
+      "chunk_seconds": 39.62054017100036,
+      "full_response": {
+        "model": "T-Decision-1-2B-Q4_K_M",
+        "answers": {
+          "work_format": {
+            "type": "choice",
+            "x_label_mass": 7.871731320411703e-05,
+            "choice": "офис",
+            "probabilities": {
+              "офис": 0.5377452318166702,
+              "гибрид": 0.092775072126855,
+              "удалённо": 0.033777965564928195,
+              "не указано": 0.33570173049154656
+            },
+            "confidence": 0.38366030908889365
+          }
+        },
+        "usage": {
+          "input_tokens": 1238,
+          "output_tokens": 0
+        }
+      },
+      "chunk_responses": [
+        {
+          "model": "T-Decision-1-2B-Q4_K_M",
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "x_label_mass": 7.352305330148441e-05,
+              "choice": "не указано",
+              "probabilities": {
+                "офис": 0.42604803524783874,
+                "гибрид": 0.09965955533735481,
+                "удалённо": 0.04240874232562966,
+                "не указано": 0.4318836670891768
+              },
+              "confidence": 0.2425115561189024
+            }
+          },
+          "usage": {
+            "input_tokens": 1111,
+            "output_tokens": 0
+          }
+        },
+        {
+          "model": "T-Decision-1-2B-Q4_K_M",
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "x_label_mass": 7.13264058664202e-05,
+              "choice": "не указано",
+              "probabilities": {
+                "офис": 0.27374519567132016,
+                "гибрид": 0.14146899572129487,
+                "удалённо": 0.05914066248442361,
+                "не указано": 0.5256451461229613
+              },
+              "confidence": 0.36752686149728175
+            }
+          },
+          "usage": {
+            "input_tokens": 276,
+            "output_tokens": 0
+          }
+        }
+      ],
+      "chunks": 2,
+      "time_ratio": 1.2381712186947058,
+      "changed": true
+    },
+    {
+      "vacancy_id": 107246803,
+      "description_chars": 4181,
+      "full_answer": "гибрид",
+      "chunk_answer": "гибрид",
+      "full_seconds": 28.794043902999874,
+      "chunk_seconds": 35.52223541500098,
+      "full_response": {
+        "model": "T-Decision-1-2B-Q4_K_M",
+        "answers": {
+          "work_format": {
+            "type": "choice",
+            "x_label_mass": 0.0003266185349926003,
+            "choice": "гибрид",
+            "probabilities": {
+              "офис": 0.026358966275404506,
+              "гибрид": 0.9355699116765096,
+              "удалённо": 0.009816233148117956,
+              "не указано": 0.028254888899968043
+            },
+            "confidence": 0.9140932155686795
+          }
+        },
+        "usage": {
+          "input_tokens": 1136,
+          "output_tokens": 0
+        }
+      },
+      "chunk_responses": [
+        {
+          "model": "T-Decision-1-2B-Q4_K_M",
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "x_label_mass": 0.000312395387695181,
+              "choice": "гибрид",
+              "probabilities": {
+                "офис": 0.02395198128124638,
+                "гибрид": 0.9329050921052754,
+                "удалённо": 0.010672974388027074,
+                "не указано": 0.03246995222545126
+              },
+              "confidence": 0.9105401228070339
+            }
+          },
+          "usage": {
+            "input_tokens": 1085,
+            "output_tokens": 0
+          }
+        },
+        {
+          "model": "T-Decision-1-2B-Q4_K_M",
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "x_label_mass": 0.00010887028713231052,
+              "choice": "не указано",
+              "probabilities": {
+                "офис": 0.047290250187112186,
+                "гибрид": 0.029996682303947038,
+                "удалённо": 0.25047312960832363,
+                "не указано": 0.6722399379006172
+              },
+              "confidence": 0.5629865838674896
+            }
+          },
+          "usage": {
+            "input_tokens": 189,
+            "output_tokens": 0
+          }
+        }
+      ],
+      "chunks": 2,
+      "time_ratio": 1.2336660850649093,
+      "changed": false
+    },
+    {
+      "vacancy_id": 107178909,
+      "description_chars": 3802,
+      "full_answer": "не указано",
+      "chunk_answer": "не указано",
+      "full_seconds": 26.864796607000244,
+      "chunk_seconds": 24.69908185099939,
+      "full_response": {
+        "model": "T-Decision-1-2B-Q4_K_M",
+        "answers": {
+          "work_format": {
+            "type": "choice",
+            "x_label_mass": 6.590831986821829e-05,
+            "choice": "не указано",
+            "probabilities": {
+              "офис": 0.21340422610290266,
+              "гибрид": 0.13393051220283633,
+              "удалённо": 0.08286397772969985,
+              "не указано": 0.5698012839645612
+            },
+            "confidence": 0.4264017119527483
+          }
+        },
+        "usage": {
+          "input_tokens": 1040,
+          "output_tokens": 0
+        }
+      },
+      "chunk_responses": [
+        {
+          "model": "T-Decision-1-2B-Q4_K_M",
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "x_label_mass": 6.590831986821829e-05,
+              "choice": "не указано",
+              "probabilities": {
+                "офис": 0.21340422610290266,
+                "гибрид": 0.13393051220283633,
+                "удалённо": 0.08286397772969985,
+                "не указано": 0.5698012839645612
+              },
+              "confidence": 0.4264017119527483
+            }
+          },
+          "usage": {
+            "input_tokens": 1040,
+            "output_tokens": 0
+          }
+        }
+      ],
+      "chunks": 1,
+      "time_ratio": 0.9193846583809041,
+      "changed": false
+    },
+    {
+      "vacancy_id": 106646678,
+      "description_chars": 3739,
+      "full_answer": "гибрид",
+      "chunk_answer": "гибрид",
+      "full_seconds": 23.980091385000378,
+      "chunk_seconds": 23.59920727000008,
+      "full_response": {
+        "model": "T-Decision-1-2B-Q4_K_M",
+        "answers": {
+          "work_format": {
+            "type": "choice",
+            "x_label_mass": 6.481725848583782e-05,
+            "choice": "гибрид",
+            "probabilities": {
+              "офис": 0.07793053187519533,
+              "гибрид": 0.4385279862962532,
+              "удалённо": 0.27121244142766104,
+              "не указано": 0.21232904040089048
+            },
+            "confidence": 0.2513706483950043
+          }
+        },
+        "usage": {
+          "input_tokens": 997,
+          "output_tokens": 0
+        }
+      },
+      "chunk_responses": [
+        {
+          "model": "T-Decision-1-2B-Q4_K_M",
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "x_label_mass": 6.481725848583782e-05,
+              "choice": "гибрид",
+              "probabilities": {
+                "офис": 0.07793053187519533,
+                "гибрид": 0.4385279862962532,
+                "удалённо": 0.27121244142766104,
+                "не указано": 0.21232904040089048
+              },
+              "confidence": 0.2513706483950043
+            }
+          },
+          "usage": {
+            "input_tokens": 997,
+            "output_tokens": 0
+          }
+        }
+      ],
+      "chunks": 1,
+      "time_ratio": 0.9841166528982228,
+      "changed": false
+    },
+    {
+      "vacancy_id": 106555428,
+      "description_chars": 3680,
+      "full_answer": "удалённо",
+      "chunk_answer": "удалённо",
+      "full_seconds": 24.08237205899968,
+      "chunk_seconds": 24.22030401900065,
+      "full_response": {
+        "model": "T-Decision-1-2B-Q4_K_M",
+        "answers": {
+          "work_format": {
+            "type": "choice",
+            "x_label_mass": 8.528686120033077e-05,
+            "choice": "удалённо",
+            "probabilities": {
+              "офис": 0.032266589216053895,
+              "гибрид": 0.10806011175868716,
+              "удалённо": 0.7126141186919852,
+              "не указано": 0.14705918033327378
+            },
+            "confidence": 0.616818824922647
+          }
+        },
+        "usage": {
+          "input_tokens": 1027,
+          "output_tokens": 0
+        }
+      },
+      "chunk_responses": [
+        {
+          "model": "T-Decision-1-2B-Q4_K_M",
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "x_label_mass": 8.528686120033077e-05,
+              "choice": "удалённо",
+              "probabilities": {
+                "офис": 0.032266589216053895,
+                "гибрид": 0.10806011175868716,
+                "удалённо": 0.7126141186919852,
+                "не указано": 0.14705918033327378
+              },
+              "confidence": 0.616818824922647
+            }
+          },
+          "usage": {
+            "input_tokens": 1027,
+            "output_tokens": 0
+          }
+        }
+      ],
+      "chunks": 1,
+      "time_ratio": 1.0057275072265741,
+      "changed": false
+    },
+    {
+      "vacancy_id": 107205735,
+      "description_chars": 3648,
+      "full_answer": "удалённо",
+      "chunk_answer": "удалённо",
+      "full_seconds": 26.07120762699924,
+      "chunk_seconds": 25.48734037900067,
+      "full_response": {
+        "model": "T-Decision-1-2B-Q4_K_M",
+        "answers": {
+          "work_format": {
+            "type": "choice",
+            "x_label_mass": 0.00039240948563537824,
+            "choice": "удалённо",
+            "probabilities": {
+              "офис": 0.007150291573052593,
+              "гибрид": 0.004558315076382709,
+              "удалённо": 0.968641072094708,
+              "не указано": 0.019650321255856633
+            },
+            "confidence": 0.9581880961262773
+          }
+        },
+        "usage": {
+          "input_tokens": 1086,
+          "output_tokens": 0
+        }
+      },
+      "chunk_responses": [
+        {
+          "model": "T-Decision-1-2B-Q4_K_M",
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "x_label_mass": 0.00039240948563537824,
+              "choice": "удалённо",
+              "probabilities": {
+                "офис": 0.007150291573052593,
+                "гибрид": 0.004558315076382709,
+                "удалённо": 0.968641072094708,
+                "не указано": 0.019650321255856633
+              },
+              "confidence": 0.9581880961262773
+            }
+          },
+          "usage": {
+            "input_tokens": 1086,
+            "output_tokens": 0
+          }
+        }
+      ],
+      "chunks": 1,
+      "time_ratio": 0.977604902068521,
+      "changed": false
+    },
+    {
+      "vacancy_id": 103936549,
+      "description_chars": 3529,
+      "full_answer": "гибрид",
+      "chunk_answer": "гибрид",
+      "full_seconds": 23.003843280000183,
+      "chunk_seconds": 22.31967266099946,
+      "full_response": {
+        "model": "T-Decision-1-2B-Q4_K_M",
+        "answers": {
+          "work_format": {
+            "type": "choice",
+            "x_label_mass": 0.00015999576308337314,
+            "choice": "гибрид",
+            "probabilities": {
+              "офис": 0.16491153064656217,
+              "гибрид": 0.7725972331001802,
+              "удалённо": 0.01313168417747863,
+              "не указано": 0.04935955207577892
+            },
+            "confidence": 0.6967963108002403
+          }
+        },
+        "usage": {
+          "input_tokens": 944,
+          "output_tokens": 0
+        }
+      },
+      "chunk_responses": [
+        {
+          "model": "T-Decision-1-2B-Q4_K_M",
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "x_label_mass": 0.00015999576308337314,
+              "choice": "гибрид",
+              "probabilities": {
+                "офис": 0.16491153064656217,
+                "гибрид": 0.7725972331001802,
+                "удалённо": 0.01313168417747863,
+                "не указано": 0.04935955207577892
+              },
+              "confidence": 0.6967963108002403
+            }
+          },
+          "usage": {
+            "input_tokens": 944,
+            "output_tokens": 0
+          }
+        }
+      ],
+      "chunks": 1,
+      "time_ratio": 0.9702584211397601,
+      "changed": false
+    },
+    {
+      "vacancy_id": 107200736,
+      "description_chars": 3402,
+      "full_answer": "не указано",
+      "chunk_answer": "не указано",
+      "full_seconds": 24.104994237999563,
+      "chunk_seconds": 23.510163547000047,
+      "full_response": {
+        "model": "T-Decision-1-2B-Q4_K_M",
+        "answers": {
+          "work_format": {
+            "type": "choice",
+            "x_label_mass": 7.232972186839876e-05,
+            "choice": "не указано",
+            "probabilities": {
+              "офис": 0.3377382346618918,
+              "гибрид": 0.10041732382278418,
+              "удалённо": 0.06993885294791513,
+              "не указано": 0.49190558856740885
+            },
+            "confidence": 0.32254078475654513
+          }
+        },
+        "usage": {
+          "input_tokens": 983,
+          "output_tokens": 0
+        }
+      },
+      "chunk_responses": [
+        {
+          "model": "T-Decision-1-2B-Q4_K_M",
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "x_label_mass": 7.232972186839876e-05,
+              "choice": "не указано",
+              "probabilities": {
+                "офис": 0.3377382346618918,
+                "гибрид": 0.10041732382278418,
+                "удалённо": 0.06993885294791513,
+                "не указано": 0.49190558856740885
+              },
+              "confidence": 0.32254078475654513
+            }
+          },
+          "usage": {
+            "input_tokens": 983,
+            "output_tokens": 0
+          }
+        }
+      ],
+      "chunks": 1,
+      "time_ratio": 0.975323342327881,
+      "changed": false
+    },
+    {
+      "vacancy_id": 77329465,
+      "description_chars": 3348,
+      "full_answer": "гибрид",
+      "chunk_answer": "гибрид",
+      "full_seconds": 22.79816935299823,
+      "chunk_seconds": 22.38872255500064,
+      "full_response": {
+        "model": "T-Decision-1-2B-Q4_K_M",
+        "answers": {
+          "work_format": {
+            "type": "choice",
+            "x_label_mass": 0.0003935641812915848,
+            "choice": "гибрид",
+            "probabilities": {
+              "офис": 0.033623460619615554,
+              "гибрид": 0.9444765288490364,
+              "удалённо": 0.012001798053965269,
+              "не указано": 0.009898212477382632
+            },
+            "confidence": 0.9259687051320485
+          }
+        },
+        "usage": {
+          "input_tokens": 937,
+          "output_tokens": 0
+        }
+      },
+      "chunk_responses": [
+        {
+          "model": "T-Decision-1-2B-Q4_K_M",
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "x_label_mass": 0.0003935641812915848,
+              "choice": "гибрид",
+              "probabilities": {
+                "офис": 0.033623460619615554,
+                "гибрид": 0.9444765288490364,
+                "удалённо": 0.012001798053965269,
+                "не указано": 0.009898212477382632
+              },
+              "confidence": 0.9259687051320485
+            }
+          },
+          "usage": {
+            "input_tokens": 937,
+            "output_tokens": 0
+          }
+        }
+      ],
+      "chunks": 1,
+      "time_ratio": 0.9820403650987116,
+      "changed": false
+    },
+    {
+      "vacancy_id": 107190033,
+      "description_chars": 3258,
+      "full_answer": "гибрид",
+      "chunk_answer": "гибрид",
+      "full_seconds": 24.82547990799867,
+      "chunk_seconds": 24.626880247998997,
+      "full_response": {
+        "model": "T-Decision-1-2B-Q4_K_M",
+        "answers": {
+          "work_format": {
+            "type": "choice",
+            "x_label_mass": 0.00016557151238201067,
+            "choice": "гибрид",
+            "probabilities": {
+              "офис": 0.020772856995381783,
+              "гибрид": 0.7984125275617882,
+              "удалённо": 0.15474848132363878,
+              "не указано": 0.026066134119191335
+            },
+            "confidence": 0.7312167034157175
+          }
+        },
+        "usage": {
+          "input_tokens": 998,
+          "output_tokens": 0
+        }
+      },
+      "chunk_responses": [
+        {
+          "model": "T-Decision-1-2B-Q4_K_M",
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "x_label_mass": 0.00016557151238201067,
+              "choice": "гибрид",
+              "probabilities": {
+                "офис": 0.020772856995381783,
+                "гибрид": 0.7984125275617882,
+                "удалённо": 0.15474848132363878,
+                "не указано": 0.026066134119191335
+              },
+              "confidence": 0.7312167034157175
+            }
+          },
+          "usage": {
+            "input_tokens": 998,
+            "output_tokens": 0
+          }
+        }
+      ],
+      "chunks": 1,
+      "time_ratio": 0.9920001683457614,
+      "changed": false
+    },
+    {
+      "vacancy_id": 102375678,
+      "description_chars": 3149,
+      "full_answer": "гибрид",
+      "chunk_answer": "гибрид",
+      "full_seconds": 22.11731187300029,
+      "chunk_seconds": 21.65573725700051,
+      "full_response": {
+        "model": "T-Decision-1-2B-Q4_K_M",
+        "answers": {
+          "work_format": {
+            "type": "choice",
+            "x_label_mass": 0.00011738223835609034,
+            "choice": "гибрид",
+            "probabilities": {
+              "офис": 0.023357581599943555,
+              "гибрид": 0.7481753965733448,
+              "удалённо": 0.14708988288259914,
+              "не указано": 0.0813771389441125
+            },
+            "confidence": 0.664233862097793
+          }
+        },
+        "usage": {
+          "input_tokens": 913,
+          "output_tokens": 0
+        }
+      },
+      "chunk_responses": [
+        {
+          "model": "T-Decision-1-2B-Q4_K_M",
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "x_label_mass": 0.00011738223835609034,
+              "choice": "гибрид",
+              "probabilities": {
+                "офис": 0.023357581599943555,
+                "гибрид": 0.7481753965733448,
+                "удалённо": 0.14708988288259914,
+                "не указано": 0.0813771389441125
+              },
+              "confidence": 0.664233862097793
+            }
+          },
+          "usage": {
+            "input_tokens": 913,
+            "output_tokens": 0
+          }
+        }
+      ],
+      "chunks": 1,
+      "time_ratio": 0.9791306186461454,
+      "changed": false
+    },
+    {
+      "vacancy_id": 103413525,
+      "description_chars": 3132,
+      "full_answer": "офис",
+      "chunk_answer": "офис",
+      "full_seconds": 22.426972814999317,
+      "chunk_seconds": 22.571491052000056,
+      "full_response": {
+        "model": "T-Decision-1-2B-Q4_K_M",
+        "answers": {
+          "work_format": {
+            "type": "choice",
+            "x_label_mass": 7.223568275257467e-05,
+            "choice": "офис",
+            "probabilities": {
+              "офис": 0.5553307262398832,
+              "гибрид": 0.10941191885371236,
+              "удалённо": 0.05164868096401144,
+              "не указано": 0.283608673942393
+            },
+            "confidence": 0.407107634986511
+          }
+        },
+        "usage": {
+          "input_tokens": 915,
+          "output_tokens": 0
+        }
+      },
+      "chunk_responses": [
+        {
+          "model": "T-Decision-1-2B-Q4_K_M",
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "x_label_mass": 7.223568275257467e-05,
+              "choice": "офис",
+              "probabilities": {
+                "офис": 0.5553307262398832,
+                "гибрид": 0.10941191885371236,
+                "удалённо": 0.05164868096401144,
+                "не указано": 0.283608673942393
+              },
+              "confidence": 0.407107634986511
+            }
+          },
+          "usage": {
+            "input_tokens": 915,
+            "output_tokens": 0
+          }
+        }
+      ],
+      "chunks": 1,
+      "time_ratio": 1.006443947571207,
+      "changed": false
+    },
+    {
+      "vacancy_id": 107211419,
+      "description_chars": 3131,
+      "full_answer": "офис",
+      "chunk_answer": "офис",
+      "full_seconds": 21.011448414999904,
+      "chunk_seconds": 21.07033377800144,
+      "full_response": {
+        "model": "T-Decision-1-2B-Q4_K_M",
+        "answers": {
+          "work_format": {
+            "type": "choice",
+            "x_label_mass": 0.00017173471029679156,
+            "choice": "офис",
+            "probabilities": {
+              "офис": 0.8481478278946927,
+              "гибрид": 0.06660417507311076,
+              "удалённо": 0.02215239837279183,
+              "не указано": 0.06309559865940474
+            },
+            "confidence": 0.7975304371929236
+          }
+        },
+        "usage": {
+          "input_tokens": 862,
+          "output_tokens": 0
+        }
+      },
+      "chunk_responses": [
+        {
+          "model": "T-Decision-1-2B-Q4_K_M",
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "x_label_mass": 0.00017173471029679156,
+              "choice": "офис",
+              "probabilities": {
+                "офис": 0.8481478278946927,
+                "гибрид": 0.06660417507311076,
+                "удалённо": 0.02215239837279183,
+                "не указано": 0.06309559865940474
+              },
+              "confidence": 0.7975304371929236
+            }
+          },
+          "usage": {
+            "input_tokens": 862,
+            "output_tokens": 0
+          }
+        }
+      ],
+      "chunks": 1,
+      "time_ratio": 1.002802537066388,
+      "changed": false
+    },
+    {
+      "vacancy_id": 107129305,
+      "description_chars": 3096,
+      "full_answer": "удалённо",
+      "chunk_answer": "удалённо",
+      "full_seconds": 25.04627501200048,
+      "chunk_seconds": 22.940274340999167,
+      "full_response": {
+        "model": "T-Decision-1-2B-Q4_K_M",
+        "answers": {
+          "work_format": {
+            "type": "choice",
+            "x_label_mass": 0.00036602315671096944,
+            "choice": "удалённо",
+            "probabilities": {
+              "офис": 0.010670372105789855,
+              "гибрид": 0.006511275417534458,
+              "удалённо": 0.9635172656505527,
+              "не указано": 0.019301086826123002
+            },
+            "confidence": 0.9513563542007369
+          }
+        },
+        "usage": {
+          "input_tokens": 968,
+          "output_tokens": 0
+        }
+      },
+      "chunk_responses": [
+        {
+          "model": "T-Decision-1-2B-Q4_K_M",
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "x_label_mass": 0.00036602315671096944,
+              "choice": "удалённо",
+              "probabilities": {
+                "офис": 0.010670372105789855,
+                "гибрид": 0.006511275417534458,
+                "удалённо": 0.9635172656505527,
+                "не указано": 0.019301086826123002
+              },
+              "confidence": 0.9513563542007369
+            }
+          },
+          "usage": {
+            "input_tokens": 968,
+            "output_tokens": 0
+          }
+        }
+      ],
+      "chunks": 1,
+      "time_ratio": 0.9159156133999065,
+      "changed": false
+    },
+    {
+      "vacancy_id": 104379423,
+      "description_chars": 3068,
+      "full_answer": "удалённо",
+      "chunk_answer": "удалённо",
+      "full_seconds": 25.746902341999885,
+      "chunk_seconds": 22.480795801999193,
+      "full_response": {
+        "model": "T-Decision-1-2B-Q4_K_M",
+        "answers": {
+          "work_format": {
+            "type": "choice",
+            "x_label_mass": 0.00010272018549907231,
+            "choice": "удалённо",
+            "probabilities": {
+              "офис": 0.033054779831375884,
+              "гибрид": 0.08272222752584422,
+              "удалённо": 0.6850654687704318,
+              "не указано": 0.19915752387234814
+            },
+            "confidence": 0.5800872916939092
+          }
+        },
+        "usage": {
+          "input_tokens": 960,
+          "output_tokens": 0
+        }
+      },
+      "chunk_responses": [
+        {
+          "model": "T-Decision-1-2B-Q4_K_M",
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "x_label_mass": 0.00010272018549907231,
+              "choice": "удалённо",
+              "probabilities": {
+                "офис": 0.033054779831375884,
+                "гибрид": 0.08272222752584422,
+                "удалённо": 0.6850654687704318,
+                "не указано": 0.19915752387234814
+              },
+              "confidence": 0.5800872916939092
+            }
+          },
+          "usage": {
+            "input_tokens": 960,
+            "output_tokens": 0
+          }
+        }
+      ],
+      "chunks": 1,
+      "time_ratio": 0.873145650819795,
+      "changed": false
+    },
+    {
+      "vacancy_id": 103239334,
+      "description_chars": 3037,
+      "full_answer": "гибрид",
+      "chunk_answer": "гибрид",
+      "full_seconds": 23.279288464000274,
+      "chunk_seconds": 22.188285013000495,
+      "full_response": {
+        "model": "T-Decision-1-2B-Q4_K_M",
+        "answers": {
+          "work_format": {
+            "type": "choice",
+            "x_label_mass": 0.00031269143023381524,
+            "choice": "гибрид",
+            "probabilities": {
+              "офис": 0.03772234175595758,
+              "гибрид": 0.9313705625172382,
+              "удалённо": 0.007730292043759919,
+              "не указано": 0.02317680368304442
+            },
+            "confidence": 0.9084940833563175
+          }
+        },
+        "usage": {
+          "input_tokens": 936,
+          "output_tokens": 0
+        }
+      },
+      "chunk_responses": [
+        {
+          "model": "T-Decision-1-2B-Q4_K_M",
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "x_label_mass": 0.00031269143023381524,
+              "choice": "гибрид",
+              "probabilities": {
+                "офис": 0.03772234175595758,
+                "гибрид": 0.9313705625172382,
+                "удалённо": 0.007730292043759919,
+                "не указано": 0.02317680368304442
+              },
+              "confidence": 0.9084940833563175
+            }
+          },
+          "usage": {
+            "input_tokens": 936,
+            "output_tokens": 0
+          }
+        }
+      ],
+      "chunks": 1,
+      "time_ratio": 0.9531341581729641,
+      "changed": false
+    },
+    {
+      "vacancy_id": 107005612,
+      "description_chars": 3025,
+      "full_answer": "гибрид",
+      "chunk_answer": "гибрид",
+      "full_seconds": 21.742487863999486,
+      "chunk_seconds": 21.60873826200077,
+      "full_response": {
+        "model": "T-Decision-1-2B-Q4_K_M",
+        "answers": {
+          "work_format": {
+            "type": "choice",
+            "x_label_mass": 0.00012359386091410608,
+            "choice": "гибрид",
+            "probabilities": {
+              "офис": 0.037488835475958555,
+              "гибрид": 0.7325415971787514,
+              "удалённо": 0.036434491992477704,
+              "не указано": 0.19353507535281225
+            },
+            "confidence": 0.6433887962383352
+          }
+        },
+        "usage": {
+          "input_tokens": 889,
+          "output_tokens": 0
+        }
+      },
+      "chunk_responses": [
+        {
+          "model": "T-Decision-1-2B-Q4_K_M",
+          "answers": {
+            "work_format": {
+              "type": "choice",
+              "x_label_mass": 0.00012359386091410608,
+              "choice": "гибрид",
+              "probabilities": {
+                "офис": 0.037488835475958555,
+                "гибрид": 0.7325415971787514,
+                "удалённо": 0.036434491992477704,
+                "не указано": 0.19353507535281225
+              },
+              "confidence": 0.6433887962383352
+            }
+          },
+          "usage": {
+            "input_tokens": 889,
+            "output_tokens": 0
+          }
+        }
+      ],
+      "chunks": 1,
+      "time_ratio": 0.9938484683613334,
+      "changed": false
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "pid": 20568,
+  "backend": "llama.cpp b12977",
+  "arguments": [
+    "--model",
+    "C:\\Users\\Юлия\\Documents\\itmo-de-streaming\\data\\models\\T-Decision-1-2B-Q4_K_M.gguf",
+    "--alias",
+    "T-Decision-1-2B-Q4_K_M",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "30000",
+    "--ctx-size",
+    "8192",
+    "--batch-size",
+    "8192",
+    "--ubatch-size",
+    "8192",
+    "--parallel",
+    "1",
+    "--no-cache-prompt",
+    "--no-context-shift",
+    "--n-gpu-layers",
+    "0",
+    "--threads",
+    "4",
+    "--flash-attn",
+    "on"
+  ],
+  "model": "T-Decision-1-2B-Q4_K_M"
+}

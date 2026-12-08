@@ -1,0 +1,389 @@
+ Container de-streaming-kafka-1 Running 
+ Container de-streaming-sink-1 Creating 
+ Container de-streaming-decision-1 Creating 
+ Container de-streaming-decision-1 Created 
+ Container de-streaming-sink-1 Created 
+ Container de-streaming-kafka-1 Waiting 
+ Container de-streaming-kafka-1 Waiting 
+ Container de-streaming-kafka-1 Healthy 
+ Container de-streaming-kafka-1 Healthy 
+ Container de-streaming-sink-1 Starting 
+ Container de-streaming-decision-1 Starting 
+ Container de-streaming-sink-1 Started 
+ Container de-streaming-decision-1 Started 
+ Container de-streaming-kafka-1 Running 
+ Container de-streaming-kafka-1 Waiting 
+ Container de-streaming-kafka-1 Healthy 
+ Container de-streaming-producer-run-e8cb8c954ceb Creating 
+ Container de-streaming-producer-run-e8cb8c954ceb Created 
+{"at": "2026-12-08T13:17:53.890+00:00", "event": "started", "count": 150}
+%4|1796735873.949|GETPID|rdkafka#producer-1| [thrd:main]: Failed to acquire idempotence PID from broker kafka:9092/1: Broker: Coordinator load in progress: retrying
+{"at": "2026-12-08T13:17:54.546+00:00", "event": "sent", "vacancy_id": 107278184, "offset": 0, "sent_at": "2026-12-08T13:17:53.896+00:00"}
+{"at": "2026-12-08T13:17:54.565+00:00", "event": "sent", "vacancy_id": 107147513, "offset": 1, "sent_at": "2026-12-08T13:17:54.551+00:00"}
+{"at": "2026-12-08T13:17:54.583+00:00", "event": "sent", "vacancy_id": 107147322, "offset": 2, "sent_at": "2026-12-08T13:17:54.570+00:00"}
+{"at": "2026-12-08T13:17:54.600+00:00", "event": "sent", "vacancy_id": 107142253, "offset": 3, "sent_at": "2026-12-08T13:17:54.588+00:00"}
+{"at": "2026-12-08T13:17:54.617+00:00", "event": "sent", "vacancy_id": 107134568, "offset": 4, "sent_at": "2026-12-08T13:17:54.604+00:00"}
+{"at": "2026-12-08T13:17:54.634+00:00", "event": "sent", "vacancy_id": 107129305, "offset": 5, "sent_at": "2026-12-08T13:17:54.621+00:00"}
+{"at": "2026-12-08T13:17:54.653+00:00", "event": "sent", "vacancy_id": 107109427, "offset": 6, "sent_at": "2026-12-08T13:17:54.639+00:00"}
+{"at": "2026-12-08T13:17:54.669+00:00", "event": "sent", "vacancy_id": 107102859, "offset": 7, "sent_at": "2026-12-08T13:17:54.657+00:00"}
+{"at": "2026-12-08T13:17:54.686+00:00", "event": "sent", "vacancy_id": 106987683, "offset": 8, "sent_at": "2026-12-08T13:17:54.674+00:00"}
+{"at": "2026-12-08T13:17:54.703+00:00", "event": "sent", "vacancy_id": 106943584, "offset": 9, "sent_at": "2026-12-08T13:17:54.690+00:00"}
+{"at": "2026-12-08T13:17:54.724+00:00", "event": "sent", "vacancy_id": 106852284, "offset": 10, "sent_at": "2026-12-08T13:17:54.709+00:00"}
+{"at": "2026-12-08T13:17:54.740+00:00", "event": "sent", "vacancy_id": 106850198, "offset": 11, "sent_at": "2026-12-08T13:17:54.728+00:00"}
+{"at": "2026-12-08T13:17:54.759+00:00", "event": "sent", "vacancy_id": 106849183, "offset": 12, "sent_at": "2026-12-08T13:17:54.746+00:00"}
+{"at": "2026-12-08T13:17:54.777+00:00", "event": "sent", "vacancy_id": 106845206, "offset": 13, "sent_at": "2026-12-08T13:17:54.764+00:00"}
+{"at": "2026-12-08T13:17:54.812+00:00", "event": "sent", "vacancy_id": 106843514, "offset": 14, "sent_at": "2026-12-08T13:17:54.782+00:00"}
+{"at": "2026-12-08T13:17:54.833+00:00", "event": "sent", "vacancy_id": 106842332, "offset": 15, "sent_at": "2026-12-08T13:17:54.818+00:00"}
+{"at": "2026-12-08T13:17:54.851+00:00", "event": "sent", "vacancy_id": 106836833, "offset": 16, "sent_at": "2026-12-08T13:17:54.838+00:00"}
+{"at": "2026-12-08T13:17:54.871+00:00", "event": "sent", "vacancy_id": 106834699, "offset": 17, "sent_at": "2026-12-08T13:17:54.857+00:00"}
+{"at": "2026-12-08T13:17:54.889+00:00", "event": "sent", "vacancy_id": 106831635, "offset": 18, "sent_at": "2026-12-08T13:17:54.875+00:00"}
+{"at": "2026-12-08T13:17:54.906+00:00", "event": "sent", "vacancy_id": 106824205, "offset": 19, "sent_at": "2026-12-08T13:17:54.894+00:00"}
+{"at": "2026-12-08T13:17:54.923+00:00", "event": "sent", "vacancy_id": 106817788, "offset": 20, "sent_at": "2026-12-08T13:17:54.911+00:00"}
+{"at": "2026-12-08T13:17:54.939+00:00", "event": "sent", "vacancy_id": 106646678, "offset": 21, "sent_at": "2026-12-08T13:17:54.928+00:00"}
+{"at": "2026-12-08T13:17:54.957+00:00", "event": "sent", "vacancy_id": 106638998, "offset": 22, "sent_at": "2026-12-08T13:17:54.944+00:00"}
+{"at": "2026-12-08T13:17:54.974+00:00", "event": "sent", "vacancy_id": 106629740, "offset": 23, "sent_at": "2026-12-08T13:17:54.961+00:00"}
+{"at": "2026-12-08T13:17:54.991+00:00", "event": "sent", "vacancy_id": 106580487, "offset": 24, "sent_at": "2026-12-08T13:17:54.979+00:00"}
+{"at": "2026-12-08T13:17:55.009+00:00", "event": "sent", "vacancy_id": 106579726, "offset": 25, "sent_at": "2026-12-08T13:17:54.995+00:00"}
+{"at": "2026-12-08T13:17:55.027+00:00", "event": "sent", "vacancy_id": 106571845, "offset": 26, "sent_at": "2026-12-08T13:17:55.014+00:00"}
+{"at": "2026-12-08T13:17:55.046+00:00", "event": "sent", "vacancy_id": 106565687, "offset": 27, "sent_at": "2026-12-08T13:17:55.032+00:00"}
+{"at": "2026-12-08T13:17:55.065+00:00", "event": "sent", "vacancy_id": 106555428, "offset": 28, "sent_at": "2026-12-08T13:17:55.051+00:00"}
+{"at": "2026-12-08T13:17:55.085+00:00", "event": "sent", "vacancy_id": 106550101, "offset": 29, "sent_at": "2026-12-08T13:17:55.070+00:00"}
+{"at": "2026-12-08T13:17:55.104+00:00", "event": "sent", "vacancy_id": 106411767, "offset": 30, "sent_at": "2026-12-08T13:17:55.091+00:00"}
+{"at": "2026-12-08T13:17:55.122+00:00", "event": "sent", "vacancy_id": 106363881, "offset": 31, "sent_at": "2026-12-08T13:17:55.108+00:00"}
+{"at": "2026-12-08T13:17:55.138+00:00", "event": "sent", "vacancy_id": 106125065, "offset": 32, "sent_at": "2026-12-08T13:17:55.126+00:00"}
+{"at": "2026-12-08T13:17:55.156+00:00", "event": "sent", "vacancy_id": 106121300, "offset": 33, "sent_at": "2026-12-08T13:17:55.143+00:00"}
+{"at": "2026-12-08T13:17:55.180+00:00", "event": "sent", "vacancy_id": 106092365, "offset": 34, "sent_at": "2026-12-08T13:17:55.161+00:00"}
+{"at": "2026-12-08T13:17:55.207+00:00", "event": "sent", "vacancy_id": 105946287, "offset": 35, "sent_at": "2026-12-08T13:17:55.189+00:00"}
+{"at": "2026-12-08T13:17:55.227+00:00", "event": "sent", "vacancy_id": 105861524, "offset": 36, "sent_at": "2026-12-08T13:17:55.213+00:00"}
+{"at": "2026-12-08T13:17:55.246+00:00", "event": "sent", "vacancy_id": 105841003, "offset": 37, "sent_at": "2026-12-08T13:17:55.233+00:00"}
+{"at": "2026-12-08T13:17:55.265+00:00", "event": "sent", "vacancy_id": 105655286, "offset": 38, "sent_at": "2026-12-08T13:17:55.251+00:00"}
+{"at": "2026-12-08T13:17:55.284+00:00", "event": "sent", "vacancy_id": 104649112, "offset": 39, "sent_at": "2026-12-08T13:17:55.270+00:00"}
+{"at": "2026-12-08T13:17:55.303+00:00", "event": "sent", "vacancy_id": 104537825, "offset": 40, "sent_at": "2026-12-08T13:17:55.289+00:00"}
+{"at": "2026-12-08T13:17:55.320+00:00", "event": "sent", "vacancy_id": 104379423, "offset": 41, "sent_at": "2026-12-08T13:17:55.308+00:00"}
+{"at": "2026-12-08T13:17:55.338+00:00", "event": "sent", "vacancy_id": 104059180, "offset": 42, "sent_at": "2026-12-08T13:17:55.324+00:00"}
+{"at": "2026-12-08T13:17:55.356+00:00", "event": "sent", "vacancy_id": 104036459, "offset": 43, "sent_at": "2026-12-08T13:17:55.343+00:00"}
+{"at": "2026-12-08T13:17:55.372+00:00", "event": "sent", "vacancy_id": 104011014, "offset": 44, "sent_at": "2026-12-08T13:17:55.361+00:00"}
+{"at": "2026-12-08T13:17:55.390+00:00", "event": "sent", "vacancy_id": 103991214, "offset": 45, "sent_at": "2026-12-08T13:17:55.378+00:00"}
+{"at": "2026-12-08T13:17:55.410+00:00", "event": "sent", "vacancy_id": 103881923, "offset": 46, "sent_at": "2026-12-08T13:17:55.395+00:00"}
+{"at": "2026-12-08T13:17:55.428+00:00", "event": "sent", "vacancy_id": 103520854, "offset": 47, "sent_at": "2026-12-08T13:17:55.415+00:00"}
+{"at": "2026-12-08T13:17:55.445+00:00", "event": "sent", "vacancy_id": 99698356, "offset": 48, "sent_at": "2026-12-08T13:17:55.433+00:00"}
+{"at": "2026-12-08T13:17:55.461+00:00", "event": "sent", "vacancy_id": 93804362, "offset": 49, "sent_at": "2026-12-08T13:17:55.449+00:00"}
+{"at": "2026-12-08T13:17:55.479+00:00", "event": "sent", "vacancy_id": 91929401, "offset": 50, "sent_at": "2026-12-08T13:17:55.467+00:00"}
+{"at": "2026-12-08T13:17:55.496+00:00", "event": "sent", "vacancy_id": 91861607, "offset": 51, "sent_at": "2026-12-08T13:17:55.483+00:00"}
+{"at": "2026-12-08T13:17:55.513+00:00", "event": "sent", "vacancy_id": 91328815, "offset": 52, "sent_at": "2026-12-08T13:17:55.500+00:00"}
+{"at": "2026-12-08T13:17:55.532+00:00", "event": "sent", "vacancy_id": 89288678, "offset": 53, "sent_at": "2026-12-08T13:17:55.519+00:00"}
+{"at": "2026-12-08T13:17:55.550+00:00", "event": "sent", "vacancy_id": 77329465, "offset": 54, "sent_at": "2026-12-08T13:17:55.537+00:00"}
+{"at": "2026-12-08T13:17:55.570+00:00", "event": "sent", "vacancy_id": 107267574, "offset": 55, "sent_at": "2026-12-08T13:17:55.555+00:00"}
+{"at": "2026-12-08T13:17:55.590+00:00", "event": "sent", "vacancy_id": 107266793, "offset": 56, "sent_at": "2026-12-08T13:17:55.576+00:00"}
+{"at": "2026-12-08T13:17:55.609+00:00", "event": "sent", "vacancy_id": 107262957, "offset": 57, "sent_at": "2026-12-08T13:17:55.595+00:00"}
+{"at": "2026-12-08T13:17:55.627+00:00", "event": "sent", "vacancy_id": 107259253, "offset": 58, "sent_at": "2026-12-08T13:17:55.613+00:00"}
+{"at": "2026-12-08T13:17:55.645+00:00", "event": "sent", "vacancy_id": 107259151, "offset": 59, "sent_at": "2026-12-08T13:17:55.632+00:00"}
+{"at": "2026-12-08T13:17:55.668+00:00", "event": "sent", "vacancy_id": 107258587, "offset": 60, "sent_at": "2026-12-08T13:17:55.651+00:00"}
+{"at": "2026-12-08T13:17:55.687+00:00", "event": "sent", "vacancy_id": 107257389, "offset": 61, "sent_at": "2026-12-08T13:17:55.673+00:00"}
+{"at": "2026-12-08T13:17:55.703+00:00", "event": "sent", "vacancy_id": 107251843, "offset": 62, "sent_at": "2026-12-08T13:17:55.691+00:00"}
+{"at": "2026-12-08T13:17:55.721+00:00", "event": "sent", "vacancy_id": 107251473, "offset": 63, "sent_at": "2026-12-08T13:17:55.708+00:00"}
+{"at": "2026-12-08T13:17:55.738+00:00", "event": "sent", "vacancy_id": 107250259, "offset": 64, "sent_at": "2026-12-08T13:17:55.726+00:00"}
+{"at": "2026-12-08T13:17:55.756+00:00", "event": "sent", "vacancy_id": 107247380, "offset": 65, "sent_at": "2026-12-08T13:17:55.743+00:00"}
+{"at": "2026-12-08T13:17:55.773+00:00", "event": "sent", "vacancy_id": 107246803, "offset": 66, "sent_at": "2026-12-08T13:17:55.761+00:00"}
+{"at": "2026-12-08T13:17:55.791+00:00", "event": "sent", "vacancy_id": 107238527, "offset": 67, "sent_at": "2026-12-08T13:17:55.779+00:00"}
+{"at": "2026-12-08T13:17:55.807+00:00", "event": "sent", "vacancy_id": 107228377, "offset": 68, "sent_at": "2026-12-08T13:17:55.796+00:00"}
+{"at": "2026-12-08T13:17:55.825+00:00", "event": "sent", "vacancy_id": 107219755, "offset": 69, "sent_at": "2026-12-08T13:17:55.813+00:00"}
+{"at": "2026-12-08T13:17:55.844+00:00", "event": "sent", "vacancy_id": 107090174, "offset": 70, "sent_at": "2026-12-08T13:17:55.830+00:00"}
+{"at": "2026-12-08T13:17:55.861+00:00", "event": "sent", "vacancy_id": 107059882, "offset": 71, "sent_at": "2026-12-08T13:17:55.848+00:00"}
+{"at": "2026-12-08T13:17:55.877+00:00", "event": "sent", "vacancy_id": 107046681, "offset": 72, "sent_at": "2026-12-08T13:17:55.865+00:00"}
+{"at": "2026-12-08T13:17:55.895+00:00", "event": "sent", "vacancy_id": 107043043, "offset": 73, "sent_at": "2026-12-08T13:17:55.882+00:00"}
+{"at": "2026-12-08T13:17:55.912+00:00", "event": "sent", "vacancy_id": 106664032, "offset": 74, "sent_at": "2026-12-08T13:17:55.900+00:00"}
+{"at": "2026-12-08T13:17:55.930+00:00", "event": "sent", "vacancy_id": 106524265, "offset": 75, "sent_at": "2026-12-08T13:17:55.917+00:00"}
+{"at": "2026-12-08T13:17:55.948+00:00", "event": "sent", "vacancy_id": 106523916, "offset": 76, "sent_at": "2026-12-08T13:17:55.935+00:00"}
+{"at": "2026-12-08T13:17:55.968+00:00", "event": "sent", "vacancy_id": 106518310, "offset": 77, "sent_at": "2026-12-08T13:17:55.954+00:00"}
+{"at": "2026-12-08T13:17:55.986+00:00", "event": "sent", "vacancy_id": 106483621, "offset": 78, "sent_at": "2026-12-08T13:17:55.973+00:00"}
+{"at": "2026-12-08T13:17:56.002+00:00", "event": "sent", "vacancy_id": 106482361, "offset": 79, "sent_at": "2026-12-08T13:17:55.991+00:00"}
+{"at": "2026-12-08T13:17:56.020+00:00", "event": "sent", "vacancy_id": 106338748, "offset": 80, "sent_at": "2026-12-08T13:17:56.007+00:00"}
+{"at": "2026-12-08T13:17:56.039+00:00", "event": "sent", "vacancy_id": 106233814, "offset": 81, "sent_at": "2026-12-08T13:17:56.025+00:00"}
+{"at": "2026-12-08T13:17:56.056+00:00", "event": "sent", "vacancy_id": 106204081, "offset": 82, "sent_at": "2026-12-08T13:17:56.044+00:00"}
+{"at": "2026-12-08T13:17:56.072+00:00", "event": "sent", "vacancy_id": 106076716, "offset": 83, "sent_at": "2026-12-08T13:17:56.059+00:00"}
+{"at": "2026-12-08T13:17:56.090+00:00", "event": "sent", "vacancy_id": 106073972, "offset": 84, "sent_at": "2026-12-08T13:17:56.077+00:00"}
+{"at": "2026-12-08T13:17:56.109+00:00", "event": "sent", "vacancy_id": 106037242, "offset": 85, "sent_at": "2026-12-08T13:17:56.095+00:00"}
+{"at": "2026-12-08T13:17:56.129+00:00", "event": "sent", "vacancy_id": 105834385, "offset": 86, "sent_at": "2026-12-08T13:17:56.114+00:00"}
+{"at": "2026-12-08T13:17:56.150+00:00", "event": "sent", "vacancy_id": 105829908, "offset": 87, "sent_at": "2026-12-08T13:17:56.137+00:00"}
+{"at": "2026-12-08T13:17:56.170+00:00", "event": "sent", "vacancy_id": 105792507, "offset": 88, "sent_at": "2026-12-08T13:17:56.155+00:00"}
+{"at": "2026-12-08T13:17:56.188+00:00", "event": "sent", "vacancy_id": 104571589, "offset": 89, "sent_at": "2026-12-08T13:17:56.176+00:00"}
+{"at": "2026-12-08T13:17:56.208+00:00", "event": "sent", "vacancy_id": 104571515, "offset": 90, "sent_at": "2026-12-08T13:17:56.192+00:00"}
+{"at": "2026-12-08T13:17:56.225+00:00", "event": "sent", "vacancy_id": 104570061, "offset": 91, "sent_at": "2026-12-08T13:17:56.213+00:00"}
+{"at": "2026-12-08T13:17:56.242+00:00", "event": "sent", "vacancy_id": 103936549, "offset": 92, "sent_at": "2026-12-08T13:17:56.230+00:00"}
+{"at": "2026-12-08T13:17:56.259+00:00", "event": "sent", "vacancy_id": 103413525, "offset": 93, "sent_at": "2026-12-08T13:17:56.246+00:00"}
+{"at": "2026-12-08T13:17:56.278+00:00", "event": "sent", "vacancy_id": 103239334, "offset": 94, "sent_at": "2026-12-08T13:17:56.264+00:00"}
+{"at": "2026-12-08T13:17:56.295+00:00", "event": "sent", "vacancy_id": 102375678, "offset": 95, "sent_at": "2026-12-08T13:17:56.283+00:00"}
+{"at": "2026-12-08T13:17:56.313+00:00", "event": "sent", "vacancy_id": 102181995, "offset": 96, "sent_at": "2026-12-08T13:17:56.300+00:00"}
+{"at": "2026-12-08T13:17:56.331+00:00", "event": "sent", "vacancy_id": 100599664, "offset": 97, "sent_at": "2026-12-08T13:17:56.318+00:00"}
+{"at": "2026-12-08T13:17:56.349+00:00", "event": "sent", "vacancy_id": 98500318, "offset": 98, "sent_at": "2026-12-08T13:17:56.335+00:00"}
+{"at": "2026-12-08T13:17:56.367+00:00", "event": "sent", "vacancy_id": 94774732, "offset": 99, "sent_at": "2026-12-08T13:17:56.353+00:00"}
+{"at": "2026-12-08T13:17:56.383+00:00", "event": "sent", "vacancy_id": 93100044, "offset": 100, "sent_at": "2026-12-08T13:17:56.371+00:00"}
+{"at": "2026-12-08T13:17:56.400+00:00", "event": "sent", "vacancy_id": 78051707, "offset": 101, "sent_at": "2026-12-08T13:17:56.388+00:00"}
+{"at": "2026-12-08T13:17:56.417+00:00", "event": "sent", "vacancy_id": 107219493, "offset": 102, "sent_at": "2026-12-08T13:17:56.405+00:00"}
+{"at": "2026-12-08T13:17:56.434+00:00", "event": "sent", "vacancy_id": 107218839, "offset": 103, "sent_at": "2026-12-08T13:17:56.421+00:00"}
+{"at": "2026-12-08T13:17:56.450+00:00", "event": "sent", "vacancy_id": 107217811, "offset": 104, "sent_at": "2026-12-08T13:17:56.438+00:00"}
+{"at": "2026-12-08T13:17:56.466+00:00", "event": "sent", "vacancy_id": 107213227, "offset": 105, "sent_at": "2026-12-08T13:17:56.455+00:00"}
+{"at": "2026-12-08T13:17:56.483+00:00", "event": "sent", "vacancy_id": 107212991, "offset": 106, "sent_at": "2026-12-08T13:17:56.471+00:00"}
+{"at": "2026-12-08T13:17:56.500+00:00", "event": "sent", "vacancy_id": 107212740, "offset": 107, "sent_at": "2026-12-08T13:17:56.487+00:00"}
+{"at": "2026-12-08T13:17:56.518+00:00", "event": "sent", "vacancy_id": 107212391, "offset": 108, "sent_at": "2026-12-08T13:17:56.504+00:00"}
+{"at": "2026-12-08T13:17:56.536+00:00", "event": "sent", "vacancy_id": 107211419, "offset": 109, "sent_at": "2026-12-08T13:17:56.522+00:00"}
+{"at": "2026-12-08T13:17:56.554+00:00", "event": "sent", "vacancy_id": 107208672, "offset": 110, "sent_at": "2026-12-08T13:17:56.541+00:00"}
+{"at": "2026-12-08T13:17:56.573+00:00", "event": "sent", "vacancy_id": 107208346, "offset": 111, "sent_at": "2026-12-08T13:17:56.559+00:00"}
+{"at": "2026-12-08T13:17:56.592+00:00", "event": "sent", "vacancy_id": 107207249, "offset": 112, "sent_at": "2026-12-08T13:17:56.578+00:00"}
+{"at": "2026-12-08T13:17:56.612+00:00", "event": "sent", "vacancy_id": 107206927, "offset": 113, "sent_at": "2026-12-08T13:17:56.598+00:00"}
+{"at": "2026-12-08T13:17:56.632+00:00", "event": "sent", "vacancy_id": 107206900, "offset": 114, "sent_at": "2026-12-08T13:17:56.618+00:00"}
+{"at": "2026-12-08T13:17:56.652+00:00", "event": "sent", "vacancy_id": 107206119, "offset": 115, "sent_at": "2026-12-08T13:17:56.637+00:00"}
+{"at": "2026-12-08T13:17:56.671+00:00", "event": "sent", "vacancy_id": 107205735, "offset": 116, "sent_at": "2026-12-08T13:17:56.656+00:00"}
+{"at": "2026-12-08T13:17:56.690+00:00", "event": "sent", "vacancy_id": 107204407, "offset": 117, "sent_at": "2026-12-08T13:17:56.676+00:00"}
+{"at": "2026-12-08T13:17:56.712+00:00", "event": "sent", "vacancy_id": 107200736, "offset": 118, "sent_at": "2026-12-08T13:17:56.697+00:00"}
+{"at": "2026-12-08T13:17:56.731+00:00", "event": "sent", "vacancy_id": 107200613, "offset": 119, "sent_at": "2026-12-08T13:17:56.718+00:00"}
+{"at": "2026-12-08T13:17:56.751+00:00", "event": "sent", "vacancy_id": 107196541, "offset": 120, "sent_at": "2026-12-08T13:17:56.736+00:00"}
+{"at": "2026-12-08T13:17:56.771+00:00", "event": "sent", "vacancy_id": 107190885, "offset": 121, "sent_at": "2026-12-08T13:17:56.756+00:00"}
+{"at": "2026-12-08T13:17:56.792+00:00", "event": "sent", "vacancy_id": 107190033, "offset": 122, "sent_at": "2026-12-08T13:17:56.777+00:00"}
+{"at": "2026-12-08T13:17:56.811+00:00", "event": "sent", "vacancy_id": 107188543, "offset": 123, "sent_at": "2026-12-08T13:17:56.797+00:00"}
+{"at": "2026-12-08T13:17:56.831+00:00", "event": "sent", "vacancy_id": 107188411, "offset": 124, "sent_at": "2026-12-08T13:17:56.816+00:00"}
+{"at": "2026-12-08T13:17:56.564+00:00", "event": "sent", "vacancy_id": 107185055, "offset": 125, "sent_at": "2026-12-08T13:17:56.837+00:00"}
+{"at": "2026-12-08T13:17:56.583+00:00", "event": "sent", "vacancy_id": 107184244, "offset": 126, "sent_at": "2026-12-08T13:17:56.569+00:00"}
+{"at": "2026-12-08T13:17:56.608+00:00", "event": "sent", "vacancy_id": 107182978, "offset": 127, "sent_at": "2026-12-08T13:17:56.589+00:00"}
+{"at": "2026-12-08T13:17:56.630+00:00", "event": "sent", "vacancy_id": 107181506, "offset": 128, "sent_at": "2026-12-08T13:17:56.613+00:00"}
+{"at": "2026-12-08T13:17:56.659+00:00", "event": "sent", "vacancy_id": 107181504, "offset": 129, "sent_at": "2026-12-08T13:17:56.637+00:00"}
+{"at": "2026-12-08T13:17:56.682+00:00", "event": "sent", "vacancy_id": 107178909, "offset": 130, "sent_at": "2026-12-08T13:17:56.665+00:00"}
+{"at": "2026-12-08T13:17:56.709+00:00", "event": "sent", "vacancy_id": 107174490, "offset": 131, "sent_at": "2026-12-08T13:17:56.689+00:00"}
+{"at": "2026-12-08T13:17:56.733+00:00", "event": "sent", "vacancy_id": 107166285, "offset": 132, "sent_at": "2026-12-08T13:17:56.715+00:00"}
+{"at": "2026-12-08T13:17:56.758+00:00", "event": "sent", "vacancy_id": 107136120, "offset": 133, "sent_at": "2026-12-08T13:17:56.740+00:00"}
+{"at": "2026-12-08T13:17:56.780+00:00", "event": "sent", "vacancy_id": 107072826, "offset": 134, "sent_at": "2026-12-08T13:17:56.764+00:00"}
+{"at": "2026-12-08T13:17:56.805+00:00", "event": "sent", "vacancy_id": 107005612, "offset": 135, "sent_at": "2026-12-08T13:17:56.787+00:00"}
+{"at": "2026-12-08T13:17:56.825+00:00", "event": "sent", "vacancy_id": 106990631, "offset": 136, "sent_at": "2026-12-08T13:17:56.810+00:00"}
+{"at": "2026-12-08T13:17:56.847+00:00", "event": "sent", "vacancy_id": 106989450, "offset": 137, "sent_at": "2026-12-08T13:17:56.832+00:00"}
+{"at": "2026-12-08T13:17:56.866+00:00", "event": "sent", "vacancy_id": 106969542, "offset": 138, "sent_at": "2026-12-08T13:17:56.852+00:00"}
+{"at": "2026-12-08T13:17:56.887+00:00", "event": "sent", "vacancy_id": 106915298, "offset": 139, "sent_at": "2026-12-08T13:17:56.872+00:00"}
+{"at": "2026-12-08T13:17:56.908+00:00", "event": "sent", "vacancy_id": 106909769, "offset": 140, "sent_at": "2026-12-08T13:17:56.893+00:00"}
+{"at": "2026-12-08T13:17:56.929+00:00", "event": "sent", "vacancy_id": 106905862, "offset": 141, "sent_at": "2026-12-08T13:17:56.914+00:00"}
+{"at": "2026-12-08T13:17:56.953+00:00", "event": "sent", "vacancy_id": 106903112, "offset": 142, "sent_at": "2026-12-08T13:17:56.935+00:00"}
+{"at": "2026-12-08T13:17:56.976+00:00", "event": "sent", "vacancy_id": 106900976, "offset": 143, "sent_at": "2026-12-08T13:17:56.960+00:00"}
+{"at": "2026-12-08T13:17:56.994+00:00", "event": "sent", "vacancy_id": 106897148, "offset": 144, "sent_at": "2026-12-08T13:17:56.981+00:00"}
+{"at": "2026-12-08T13:17:57.012+00:00", "event": "sent", "vacancy_id": 106895039, "offset": 145, "sent_at": "2026-12-08T13:17:56.999+00:00"}
+{"at": "2026-12-08T13:17:57.034+00:00", "event": "sent", "vacancy_id": 106893148, "offset": 146, "sent_at": "2026-12-08T13:17:57.018+00:00"}
+{"at": "2026-12-08T13:17:57.052+00:00", "event": "sent", "vacancy_id": 106876082, "offset": 147, "sent_at": "2026-12-08T13:17:57.039+00:00"}
+{"at": "2026-12-08T13:17:57.070+00:00", "event": "sent", "vacancy_id": 106707732, "offset": 148, "sent_at": "2026-12-08T13:17:57.057+00:00"}
+{"at": "2026-12-08T13:17:57.089+00:00", "event": "sent", "vacancy_id": 106698306, "offset": 149, "sent_at": "2026-12-08T13:17:57.076+00:00"}
+Iceberg answers: 0 / 150
+ Container de-streaming-tools-run-892a481290a7 Creating 
+ Container de-streaming-tools-run-892a481290a7 Created 
+{"at": "2026-12-08T13:18:05.595+00:00", "event": "sample", "committed_offset": 0, "high_offset": 150, "kafka_group_lag": 150, "sent": 150, "iceberg_rows": 0, "end_to_end_pending": 150}
+Iceberg answers: 1 / 150
+Iceberg answers: 2 / 150
+Iceberg answers: 3 / 150
+Iceberg answers: 4 / 150
+Iceberg answers: 5 / 150
+Iceberg answers: 6 / 150
+Iceberg answers: 7 / 150
+Iceberg answers: 8 / 150
+Iceberg answers: 9 / 150
+Iceberg answers: 10 / 150
+ Container de-streaming-tools-run-a4ef8fef2de1 Creating 
+ Container de-streaming-tools-run-a4ef8fef2de1 Created 
+{"at": "2026-12-08T13:23:38.225+00:00", "event": "sample", "committed_offset": 10, "high_offset": 150, "kafka_group_lag": 140, "sent": 150, "iceberg_rows": 10, "end_to_end_pending": 140}
+Iceberg answers: 11 / 150
+Iceberg answers: 12 / 150
+Iceberg answers: 13 / 150
+Iceberg answers: 14 / 150
+Iceberg answers: 15 / 150
+Iceberg answers: 16 / 150
+Iceberg answers: 17 / 150
+Iceberg answers: 18 / 150
+Iceberg answers: 19 / 150
+Iceberg answers: 20 / 150
+ Container de-streaming-tools-run-d90d5b668465 Creating 
+ Container de-streaming-tools-run-d90d5b668465 Created 
+{"at": "2026-12-08T13:28:37.354+00:00", "event": "sample", "committed_offset": 20, "high_offset": 150, "kafka_group_lag": 130, "sent": 150, "iceberg_rows": 20, "end_to_end_pending": 130}
+Iceberg answers: 21 / 150
+Iceberg answers: 22 / 150
+Iceberg answers: 23 / 150
+Iceberg answers: 24 / 150
+Iceberg answers: 25 / 150
+Iceberg answers: 26 / 150
+Iceberg answers: 27 / 150
+Iceberg answers: 28 / 150
+Iceberg answers: 29 / 150
+Iceberg answers: 30 / 150
+ Container de-streaming-tools-run-34cd4f95bdae Creating 
+ Container de-streaming-tools-run-34cd4f95bdae Created 
+{"at": "2026-12-08T13:36:55.027+00:00", "event": "sample", "committed_offset": 30, "high_offset": 150, "kafka_group_lag": 120, "sent": 150, "iceberg_rows": 30, "end_to_end_pending": 120}
+Iceberg answers: 31 / 150
+Iceberg answers: 32 / 150
+Iceberg answers: 33 / 150
+Iceberg answers: 34 / 150
+Iceberg answers: 35 / 150
+Iceberg answers: 36 / 150
+Iceberg answers: 37 / 150
+Iceberg answers: 38 / 150
+Iceberg answers: 39 / 150
+Iceberg answers: 40 / 150
+ Container de-streaming-tools-run-fc99cd8c53b0 Creating 
+ Container de-streaming-tools-run-fc99cd8c53b0 Created 
+{"at": "2026-12-08T13:42:28.467+00:00", "event": "sample", "committed_offset": 40, "high_offset": 150, "kafka_group_lag": 110, "sent": 150, "iceberg_rows": 40, "end_to_end_pending": 110}
+Iceberg answers: 41 / 150
+Iceberg answers: 42 / 150
+Iceberg answers: 43 / 150
+Iceberg answers: 44 / 150
+Iceberg answers: 45 / 150
+Iceberg answers: 46 / 150
+Iceberg answers: 47 / 150
+Iceberg answers: 48 / 150
+Iceberg answers: 49 / 150
+Iceberg answers: 50 / 150
+ Container de-streaming-tools-run-9c24ce83b896 Creating 
+ Container de-streaming-tools-run-9c24ce83b896 Created 
+{"at": "2026-12-08T13:48:30.562+00:00", "event": "sample", "committed_offset": 50, "high_offset": 150, "kafka_group_lag": 100, "sent": 150, "iceberg_rows": 50, "end_to_end_pending": 100}
+Iceberg answers: 51 / 150
+Iceberg answers: 52 / 150
+Iceberg answers: 53 / 150
+Iceberg answers: 54 / 150
+Iceberg answers: 55 / 150
+Iceberg answers: 56 / 150
+Iceberg answers: 57 / 150
+Iceberg answers: 58 / 150
+Iceberg answers: 59 / 150
+Iceberg answers: 60 / 150
+ Container de-streaming-tools-run-1be966a80dc9 Creating 
+ Container de-streaming-tools-run-1be966a80dc9 Created 
+{"at": "2026-12-08T13:54:21.507+00:00", "event": "sample", "committed_offset": 60, "high_offset": 150, "kafka_group_lag": 90, "sent": 150, "iceberg_rows": 60, "end_to_end_pending": 90}
+Iceberg answers: 61 / 150
+Iceberg answers: 62 / 150
+Iceberg answers: 63 / 150
+Iceberg answers: 64 / 150
+Iceberg answers: 65 / 150
+Iceberg answers: 66 / 150
+Iceberg answers: 67 / 150
+Iceberg answers: 68 / 150
+Iceberg answers: 69 / 150
+Iceberg answers: 70 / 150
+ Container de-streaming-tools-run-33e064b58eba Creating 
+ Container de-streaming-tools-run-33e064b58eba Created 
+{"at": "2026-12-08T14:00:43.475+00:00", "event": "sample", "committed_offset": 70, "high_offset": 150, "kafka_group_lag": 80, "sent": 150, "iceberg_rows": 70, "end_to_end_pending": 80}
+Iceberg answers: 71 / 150
+Iceberg answers: 72 / 150
+Iceberg answers: 73 / 150
+Iceberg answers: 74 / 150
+Iceberg answers: 75 / 150
+ Container de-streaming-tools-run-c5b8f30d930d Creating 
+ Container de-streaming-tools-run-c5b8f30d930d Created 
+{"at": "2026-12-08T14:03:27.416+00:00", "event": "sample", "committed_offset": 75, "high_offset": 150, "kafka_group_lag": 75, "sent": 150, "iceberg_rows": 75, "end_to_end_pending": 75}
+ Container de-streaming-decision-1 Killing 
+ Container de-streaming-decision-1 Killed 
+ Container de-streaming-tools-run-265da70aead7 Creating 
+ Container de-streaming-tools-run-265da70aead7 Created 
+{"at": "2026-12-08T14:03:36.711+00:00", "event": "sample", "committed_offset": 75, "high_offset": 150, "kafka_group_lag": 75, "sent": 150, "iceberg_rows": 75, "end_to_end_pending": 75}
+Decision remains stopped; 60 seconds elapsed.
+ Container de-streaming-tools-run-5506812aeb5f Creating 
+ Container de-streaming-tools-run-5506812aeb5f Created 
+{"at": "2026-12-08T14:05:44.576+00:00", "event": "sample", "committed_offset": 75, "high_offset": 150, "kafka_group_lag": 75, "sent": 150, "iceberg_rows": 75, "end_to_end_pending": 75}
+ Container de-streaming-kafka-1 Waiting 
+ Container de-streaming-kafka-1 Healthy 
+ Container de-streaming-decision-1 Starting 
+ Container de-streaming-decision-1 Started 
+Decision restarted; expected input offset: 75
+Iceberg answers: 76 / 150
+Iceberg answers: 77 / 150
+Iceberg answers: 78 / 150
+Iceberg answers: 79 / 150
+Iceberg answers: 80 / 150
+ Container de-streaming-tools-run-c08c994e0bd1 Creating 
+ Container de-streaming-tools-run-c08c994e0bd1 Created 
+{"at": "2026-12-08T14:08:06.040+00:00", "event": "sample", "committed_offset": 80, "high_offset": 150, "kafka_group_lag": 70, "sent": 150, "iceberg_rows": 80, "end_to_end_pending": 70}
+Iceberg answers: 81 / 150
+Iceberg answers: 82 / 150
+Iceberg answers: 83 / 150
+Iceberg answers: 84 / 150
+Iceberg answers: 85 / 150
+Iceberg answers: 86 / 150
+Iceberg answers: 87 / 150
+Iceberg answers: 88 / 150
+Iceberg answers: 89 / 150
+Iceberg answers: 90 / 150
+ Container de-streaming-tools-run-3d833f105388 Creating 
+ Container de-streaming-tools-run-3d833f105388 Created 
+{"at": "2026-12-08T14:11:46.505+00:00", "event": "sample", "committed_offset": 90, "high_offset": 150, "kafka_group_lag": 60, "sent": 150, "iceberg_rows": 90, "end_to_end_pending": 60}
+Iceberg answers: 91 / 150
+Iceberg answers: 92 / 150
+Iceberg answers: 93 / 150
+Iceberg answers: 94 / 150
+Iceberg answers: 95 / 150
+Iceberg answers: 96 / 150
+Iceberg answers: 97 / 150
+Iceberg answers: 98 / 150
+Iceberg answers: 99 / 150
+Iceberg answers: 100 / 150
+ Container de-streaming-tools-run-265d264bdae1 Creating 
+ Container de-streaming-tools-run-265d264bdae1 Created 
+{"at": "2026-12-08T14:15:56.415+00:00", "event": "sample", "committed_offset": 100, "high_offset": 150, "kafka_group_lag": 50, "sent": 150, "iceberg_rows": 100, "end_to_end_pending": 50}
+Iceberg answers: 101 / 150
+Iceberg answers: 102 / 150
+Iceberg answers: 103 / 150
+Iceberg answers: 104 / 150
+Iceberg answers: 105 / 150
+Iceberg answers: 106 / 150
+Iceberg answers: 107 / 150
+Iceberg answers: 108 / 150
+Iceberg answers: 109 / 150
+Iceberg answers: 110 / 150
+ Container de-streaming-tools-run-089a7cdef97a Creating 
+ Container de-streaming-tools-run-089a7cdef97a Created 
+{"at": "2026-12-08T14:19:40.191+00:00", "event": "sample", "committed_offset": 110, "high_offset": 150, "kafka_group_lag": 40, "sent": 150, "iceberg_rows": 110, "end_to_end_pending": 40}
+Iceberg answers: 111 / 150
+Iceberg answers: 112 / 150
+Iceberg answers: 113 / 150
+Iceberg answers: 114 / 150
+Iceberg answers: 115 / 150
+Iceberg answers: 116 / 150
+Iceberg answers: 117 / 150
+Iceberg answers: 118 / 150
+Iceberg answers: 119 / 150
+Iceberg answers: 120 / 150
+ Container de-streaming-tools-run-db341e90b34e Creating 
+ Container de-streaming-tools-run-db341e90b34e Created 
+{"at": "2026-12-08T14:23:42.854+00:00", "event": "sample", "committed_offset": 120, "high_offset": 150, "kafka_group_lag": 30, "sent": 150, "iceberg_rows": 120, "end_to_end_pending": 30}
+Iceberg answers: 121 / 150
+Iceberg answers: 122 / 150
+Iceberg answers: 123 / 150
+Iceberg answers: 124 / 150
+Iceberg answers: 125 / 150
+Iceberg answers: 126 / 150
+Iceberg answers: 127 / 150
+Iceberg answers: 128 / 150
+Iceberg answers: 129 / 150
+Iceberg answers: 130 / 150
+ Container de-streaming-tools-run-cc3f7a17b38f Creating 
+ Container de-streaming-tools-run-cc3f7a17b38f Created 
+{"at": "2026-12-08T14:27:59.704+00:00", "event": "sample", "committed_offset": 130, "high_offset": 150, "kafka_group_lag": 20, "sent": 150, "iceberg_rows": 130, "end_to_end_pending": 20}
+Iceberg answers: 131 / 150
+Iceberg answers: 132 / 150
+Iceberg answers: 133 / 150
+Iceberg answers: 134 / 150
+Iceberg answers: 135 / 150
+Iceberg answers: 136 / 150
+Iceberg answers: 137 / 150
+Iceberg answers: 138 / 150
+Iceberg answers: 139 / 150
+Iceberg answers: 140 / 150
+ Container de-streaming-tools-run-8e11baffa364 Creating 
+ Container de-streaming-tools-run-8e11baffa364 Created 
+{"at": "2026-12-08T14:31:55.153+00:00", "event": "sample", "committed_offset": 140, "high_offset": 150, "kafka_group_lag": 10, "sent": 150, "iceberg_rows": 140, "end_to_end_pending": 10}
+Iceberg answers: 141 / 150
+Iceberg answers: 142 / 150
+Iceberg answers: 143 / 150
+Iceberg answers: 144 / 150
+Iceberg answers: 145 / 150
+Iceberg answers: 146 / 150
+Iceberg answers: 147 / 150
+Iceberg answers: 148 / 150
+Iceberg answers: 149 / 150
+Iceberg answers: 150 / 150
+ Container de-streaming-tools-run-250cf03c98dc Creating 
+ Container de-streaming-tools-run-250cf03c98dc Created 
+{"at": "2026-12-08T14:36:50.106+00:00", "event": "sample", "committed_offset": 150, "high_offset": 150, "kafka_group_lag": 0, "sent": 150, "iceberg_rows": 150, "end_to_end_pending": 0}
+ Container de-streaming-tools-run-0aab12d24347 Creating 
+ Container de-streaming-tools-run-0aab12d24347 Created 
+{"run_id": "stream-001", "expected": 150, "actual": 150, "missing": [], "extra": [], "duplicates": [], "status": "passed", "resume_offset": 75, "expected_resume_offset": 75, "pause_seconds": 136.270835, "elapsed_seconds": 4727.33, "vacancies_per_minute_including_pause": 1.9038230882971996, "vacancies_per_minute_excluding_pause": 1.960331957516823, "mean_inference_seconds": 31.425418759266577}

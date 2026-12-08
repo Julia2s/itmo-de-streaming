@@ -1,0 +1,39 @@
+{
+  "change": "Request full vocabulary probabilities immediately; preserve prompts and disable prompt reuse",
+  "max_probability_difference": 0.0,
+  "same_choices": true,
+  "seconds": 25.298870274000365,
+  "response": {
+    "model": "T-Decision-1-2B-Q4_K_M",
+    "answers": {
+      "work_format": {
+        "type": "choice",
+        "x_label_mass": 0.0005618390777632988,
+        "choice": "удалённо",
+        "probabilities": {
+          "офис": 0.003664959401904824,
+          "гибрид": 0.002919826636651812,
+          "удалённо": 0.9796545200811085,
+          "не указано": 0.013760693880334773
+        },
+        "confidence": 0.9728726934414781
+      },
+      "grade": {
+        "type": "choice",
+        "x_label_mass": 9.293618357929707e-05,
+        "choice": "middle",
+        "probabilities": {
+          "junior": 0.009046588659255556,
+          "middle": 0.525134115654176,
+          "senior": 0.3912657464695232,
+          "lead": 0.07455354921704531
+        },
+        "confidence": 0.36684548753890134
+      }
+    },
+    "usage": {
+      "input_tokens": 293,
+      "output_tokens": 0
+    }
+  }
+}

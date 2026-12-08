@@ -1,0 +1,26 @@
+{
+  "checked_at": "2026-12-08T14:38:37.956+00:00",
+  "catalog_db": "/workspace/data/run-20261208-01/s3/catalog.db",
+  "table": "streaming.answers",
+  "total_table_rows": 150,
+  "csv_rows": 150,
+  "csv_columns": [
+    "vacancy_id",
+    "grade",
+    "work_format",
+    "model",
+    "answered_at",
+    "run_id",
+    "sent_at",
+    "inference_seconds",
+    "source_offset"
+  ],
+  "csv_matches_iceberg": true,
+  "source_offsets_and_timestamps_match": true,
+  "model_matches_backend_alias": true,
+  "silver_rows": 5158,
+  "silver_snapshot_id": 4773713447058723308,
+  "old_silver_snapshot_retained": true,
+  "gold_snapshot_id": 2599623555322541836,
+  "gold_snapshot_unchanged": true
+}

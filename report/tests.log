@@ -1,0 +1,11 @@
+ Container de-streaming-tools-run-b2b1e6c20c86 Creating 
+ Container de-streaming-tools-run-b2b1e6c20c86 Created 
+test_answer_schema_rejects_invalid_labels (test_streaming.StreamingTest.test_answer_schema_rejects_invalid_labels) ... ok
+test_chunk_aggregation (test_streaming.StreamingTest.test_chunk_aggregation) ... ok
+test_chunks_preserve_all_characters (test_streaming.StreamingTest.test_chunks_preserve_all_characters) ... ok
+test_sink_upsert_survives_replay (test_streaming.StreamingTest.test_sink_upsert_survives_replay) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 1.010s
+
+OK

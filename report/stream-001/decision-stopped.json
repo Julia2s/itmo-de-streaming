@@ -1,0 +1,17 @@
+{
+  "state": {
+    "Status": "exited",
+    "Running": false,
+    "Paused": false,
+    "Restarting": false,
+    "OOMKilled": false,
+    "Dead": false,
+    "Pid": 0,
+    "ExitCode": 137,
+    "Error": "",
+    "StartedAt": "2026-12-08T13:17:50.149045641Z",
+    "FinishedAt": "2026-12-08T14:03:28.573194467Z"
+  },
+  "observed_at": "2026-12-08T14:04:29.7841675+00:00",
+  "container": "de-streaming-decision-1"
+}

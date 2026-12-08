@@ -1,0 +1,5 @@
+
+
+Consumer group 'decision-stream-001' has no active members.
+GROUP               TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+decision-stream-001 vacancies       0          75              150             75              -               -               -

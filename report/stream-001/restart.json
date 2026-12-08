@@ -1,0 +1,10 @@
+{
+  "iceberg_rows_at_stop": 75,
+  "signal": "SIGKILL",
+  "run_id": "stream-001",
+  "expected_resume_offset": 75,
+  "group": "decision-stream-001",
+  "pause_seconds": 136.270835,
+  "stopped_at": "2026-12-08T14:03:30.2892700+00:00",
+  "restarted_at": "2026-12-08T14:05:46.5601050+00:00"
+}

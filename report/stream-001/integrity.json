@@ -1,0 +1,16 @@
+{
+  "run_id": "stream-001",
+  "expected": 150,
+  "actual": 150,
+  "missing": [],
+  "extra": [],
+  "duplicates": [],
+  "status": "passed",
+  "resume_offset": 75,
+  "expected_resume_offset": 75,
+  "pause_seconds": 136.270835,
+  "elapsed_seconds": 4727.33,
+  "vacancies_per_minute_including_pause": 1.9038230882971996,
+  "vacancies_per_minute_excluding_pause": 1.960331957516823,
+  "mean_inference_seconds": 31.425418759266577
+}

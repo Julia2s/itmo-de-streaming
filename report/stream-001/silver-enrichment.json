@@ -1,0 +1,43 @@
+{
+  "table": [
+    "silver",
+    "devops_vacancies"
+  ],
+  "before_snapshot_id": 8835128145415302961,
+  "after_snapshot_id": 4773713447058723308,
+  "rows": 5158,
+  "old_columns_unchanged": true,
+  "gold_snapshot_unchanged": true,
+  "fields": [
+    "source",
+    "vacancy_id",
+    "snapshot_date_raw",
+    "published_at_raw",
+    "role",
+    "salary_from_raw",
+    "salary_to_raw",
+    "currency",
+    "gross_raw",
+    "key_skills",
+    "published_at",
+    "snapshot_date",
+    "skills",
+    "salary_from",
+    "salary_to",
+    "gross",
+    "salary_hw3_rub",
+    "missing_identity",
+    "bad_published_at",
+    "bad_salary_number",
+    "reversed_salary",
+    "salary_out_of_range",
+    "unknown_currency",
+    "unknown_gross",
+    "bad_skills",
+    "quality_errors",
+    "salary_net_rub",
+    "name",
+    "description"
+  ],
+  "gold_snapshot_id": 2599623555322541836
+}

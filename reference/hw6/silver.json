@@ -1,0 +1,296 @@
+{
+  "inspected_at": "2026-12-08T12:59:06.248+00:00",
+  "table": "silver.devops_vacancies",
+  "location": "s3://iceberg-homework/run-20261208-01/warehouse/silver/devops_vacancies",
+  "schema": {
+    "type": "struct",
+    "fields": [
+      {
+        "id": 1,
+        "name": "source",
+        "type": "string",
+        "required": false
+      },
+      {
+        "id": 2,
+        "name": "vacancy_id",
+        "type": "string",
+        "required": false
+      },
+      {
+        "id": 3,
+        "name": "snapshot_date_raw",
+        "type": "string",
+        "required": false
+      },
+      {
+        "id": 4,
+        "name": "published_at_raw",
+        "type": "string",
+        "required": false
+      },
+      {
+        "id": 5,
+        "name": "role",
+        "type": "string",
+        "required": false
+      },
+      {
+        "id": 6,
+        "name": "salary_from_raw",
+        "type": "string",
+        "required": false
+      },
+      {
+        "id": 7,
+        "name": "salary_to_raw",
+        "type": "string",
+        "required": false
+      },
+      {
+        "id": 8,
+        "name": "currency",
+        "type": "string",
+        "required": false
+      },
+      {
+        "id": 9,
+        "name": "gross_raw",
+        "type": "string",
+        "required": false
+      },
+      {
+        "id": 10,
+        "name": "key_skills",
+        "type": "string",
+        "required": false
+      },
+      {
+        "id": 11,
+        "name": "published_at",
+        "type": "date",
+        "required": false
+      },
+      {
+        "id": 12,
+        "name": "snapshot_date",
+        "type": "date",
+        "required": false
+      },
+      {
+        "id": 13,
+        "name": "skills",
+        "type": {
+          "type": "list",
+          "element-id": 28,
+          "element": "string",
+          "element-required": true
+        },
+        "required": false
+      },
+      {
+        "id": 14,
+        "name": "salary_from",
+        "type": "double",
+        "required": false
+      },
+      {
+        "id": 15,
+        "name": "salary_to",
+        "type": "double",
+        "required": false
+      },
+      {
+        "id": 16,
+        "name": "gross",
+        "type": "boolean",
+        "required": false
+      },
+      {
+        "id": 17,
+        "name": "salary_hw3_rub",
+        "type": "double",
+        "required": false
+      },
+      {
+        "id": 18,
+        "name": "missing_identity",
+        "type": "boolean",
+        "required": true
+      },
+      {
+        "id": 19,
+        "name": "bad_published_at",
+        "type": "boolean",
+        "required": true
+      },
+      {
+        "id": 20,
+        "name": "bad_salary_number",
+        "type": "boolean",
+        "required": true
+      },
+      {
+        "id": 21,
+        "name": "reversed_salary",
+        "type": "boolean",
+        "required": true
+      },
+      {
+        "id": 22,
+        "name": "salary_out_of_range",
+        "type": "boolean",
+        "required": true
+      },
+      {
+        "id": 23,
+        "name": "unknown_currency",
+        "type": "boolean",
+        "required": true
+      },
+      {
+        "id": 24,
+        "name": "unknown_gross",
+        "type": "boolean",
+        "required": true
+      },
+      {
+        "id": 25,
+        "name": "bad_skills",
+        "type": "boolean",
+        "required": true
+      },
+      {
+        "id": 26,
+        "name": "quality_errors",
+        "type": {
+          "type": "list",
+          "element-id": 29,
+          "element": "string",
+          "element-required": false
+        },
+        "required": true
+      },
+      {
+        "id": 27,
+        "name": "salary_net_rub",
+        "type": "double",
+        "required": false
+      },
+      {
+        "id": 30,
+        "name": "name",
+        "type": "string",
+        "required": false
+      },
+      {
+        "id": 31,
+        "name": "description",
+        "type": "string",
+        "required": false
+      }
+    ],
+    "schema-id": 1,
+    "identifier-field-ids": []
+  },
+  "partition_spec": {
+    "spec-id": 1,
+    "fields": [
+      {
+        "source-id": 11,
+        "field-id": 1000,
+        "transform": "month",
+        "name": "published_month"
+      }
+    ]
+  },
+  "snapshot_id": 4773713447058723308,
+  "snapshots": [
+    {
+      "snapshot-id": 2846607387847954526,
+      "sequence-number": 1,
+      "timestamp-ms": 1796721569297,
+      "manifest-list": "s3://iceberg-homework/run-20261208-01/warehouse/silver/devops_vacancies/metadata/snap-2846607387847954526-0-9b4e294a-bdc5-4aea-99b0-db9143760796.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "221098",
+        "added-data-files": "10",
+        "added-records": "2404",
+        "changed-partition-count": "10",
+        "total-data-files": "10",
+        "total-delete-files": "0",
+        "total-records": "2404",
+        "total-files-size": "221098",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 8835128145415302961,
+      "parent-snapshot-id": 2846607387847954526,
+      "sequence-number": 2,
+      "timestamp-ms": 1796721570420,
+      "manifest-list": "s3://iceberg-homework/run-20261208-01/warehouse/silver/devops_vacancies/metadata/snap-8835128145415302961-0-4e0b614a-814f-496d-8237-1248843ca456.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "223047",
+        "added-data-files": "10",
+        "added-records": "2754",
+        "changed-partition-count": "10",
+        "total-data-files": "20",
+        "total-delete-files": "0",
+        "total-records": "5158",
+        "total-files-size": "444145",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 0
+    },
+    {
+      "snapshot-id": 6978758880959055746,
+      "parent-snapshot-id": 8835128145415302961,
+      "sequence-number": 3,
+      "timestamp-ms": 1796733715971,
+      "manifest-list": "s3://iceberg-homework/run-20261208-01/warehouse/silver/devops_vacancies/metadata/snap-6978758880959055746-0-66c6ad54-3478-48ac-a9aa-b78d3a1ad015.avro",
+      "summary": {
+        "operation": "delete",
+        "removed-files-size": "444145",
+        "deleted-data-files": "20",
+        "deleted-records": "5158",
+        "changed-partition-count": "10",
+        "reason": "add name and description for streaming HW",
+        "total-data-files": "0",
+        "total-delete-files": "0",
+        "total-records": "0",
+        "total-files-size": "0",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 1
+    },
+    {
+      "snapshot-id": 4773713447058723308,
+      "parent-snapshot-id": 6978758880959055746,
+      "sequence-number": 4,
+      "timestamp-ms": 1796733716796,
+      "manifest-list": "s3://iceberg-homework/run-20261208-01/warehouse/silver/devops_vacancies/metadata/snap-4773713447058723308-0-e0ff0b89-efff-4de5-887b-d845939aa13d.avro",
+      "summary": {
+        "operation": "append",
+        "added-files-size": "5003732",
+        "added-data-files": "10",
+        "added-records": "5158",
+        "changed-partition-count": "10",
+        "reason": "add name and description for streaming HW",
+        "total-data-files": "10",
+        "total-delete-files": "0",
+        "total-records": "5158",
+        "total-files-size": "5003732",
+        "total-position-deletes": "0",
+        "total-equality-deletes": "0"
+      },
+      "schema-id": 1
+    }
+  ],
+  "rows": 5158
+}
